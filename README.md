@@ -32,26 +32,8 @@ HTML5 | CSS3 | JavaScript (ES6) | GSAP | Font Awesome | Netlify (Deployment)
 
 ---
 
-### 2. **Hafsa Portfolio Website** 💻✨
-**Live Demo:** [https://your-portfolio-link.netlify.app](https://your-portfolio-link.netlify.app)
-
-**Description:**  
-A **personal portfolio website** showcasing my **projects, skills, and experience**. Designed to highlight **UI/UX sense and frontend capabilities**.
-
-**Key Features:**
-- Smooth scrolling and interactive sections
-- Project showcase with modals & hover effects
-- Skills & experience sections with badge indicators
-- Responsive and mobile-friendly layout
-- Elegant typography & color palette
-
-**Technologies Used:**  
-HTML5 | CSS3 | JavaScript | Flexbox & Grid | GSAP Animations | Netlify
-
----
-
-### 3. **Image Gallery / Visual Showcase** 🖼️
-**Live Demo:** [https://your-gallery-link.netlify.app](https://your-gallery-link.netlify.app)
+### 2. **Image Gallery / Visual Showcase** 🖼️
+**Live Demo:** [[https://pixora-image-gallery.netlify.app/](https://pixora-image-gallery.netlify.app/)]
 
 **Description:**  
 An **interactive image gallery** demonstrating **dynamic layout, filtering, and hover animations**. Perfect for visual content presentation.

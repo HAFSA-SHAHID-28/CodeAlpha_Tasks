@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pixora – Image Gallery</title>
+    <meta name="author" content="Hafsa Shahid">
+    <meta name="copyright" content="© 2025 Hafsa Shahid. All rights reserved.">
+
+    <!-- gsap cdn -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/gsap.min.js" integrity="sha512-NcZdtrT77bJr4STcmsGAESr06BYGE8woZdSdEgqnpyqac7sugNO+Tr4bGwGF3MsnEkGKhU2KL2xh6Ec+BqsaHA==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+
+    <!-- font awesome cdn -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <!-- custom css -->
+    <link rel="stylesheet" href="./style.css">
+
+    <!-- Disable source view by right click -->
+    <script>
+        document.addEventListener('contextmenu', event => event.preventDefault());
+    </script>
+    <style>
+        ::selection { background: #fff; color: #000; }
+        body::after {
+            content: "© 2025 Hafsa Shahid";
+            position: fixed;
+            bottom: 5px;
+            right: 10px;
+            font-size: 10px;
+            opacity: 0.6;
+        }
+    </style>
+
+</head>
+<body>
+    
+        <!-- main heading -->
+        <h1 class="heading">Pixora – Image Gallery</h1>
+
+        <!-- filter buttons -->
+        <div class="filter-buttons">
+            <button data-filter="all">All</button>
+            <button data-filter="city">City</button>
+            <button data-filter="car">Car</button>
+            <button data-filter="nature">Nature</button>
+            <button data-filter="art">Art</button>
+            <button data-filter="food">Food</button>
+        </div>
+
+        <!-- main gallery -->
+        <div class="gallery-container">
+
+            <!-- city -->
+            <div class="gallery-item" data-category="city"><img src="./assets/city (4).jpg" alt="city"></div>
+            <div class="gallery-item" data-category="city"><img src="./assets/city (2).jpg" alt="city"></div>
+            <div class="gallery-item" data-category="city"><img src="./assets/city (3).jpg" alt="city"></div>
+            <div class="gallery-item" data-category="city"><img src="./assets/city (1).jpg" alt="city"></div>
+
+            <!-- cars -->
+            <div class="gallery-item" data-category="car"><img src="./assets/cars (4).jpg" alt="car"></div>    
+            <div class="gallery-item" data-category="car"><img src="./assets/cars (6).jpg" alt="car"></div>
+            <div class="gallery-item" data-category="car"><img src="./assets/cars (3).jpg" alt="car"></div>
+            <div class="gallery-item" data-category="car"><img src="./assets/cars (2).jpg" alt="car"></div>
+
+            <!-- nature -->
+            <div class="gallery-item" data-category="nature"><img src="./assets/nature (4).jpg" alt="nature"></div>
+            <div class="gallery-item" data-category="nature"><img src="./assets/nature (2).jpg" alt="nature"></div>
+            <div class="gallery-item" data-category="nature"><img src="./assets/nature (3).jpg" alt="nature"></div>
+            <div class="gallery-item" data-category="nature"><img src="./assets/nature (1).jpg" alt="nature"></div>
+
+            <!-- art -->
+            <div class="gallery-item" data-category="art"><img src="./assets/art (2).jpg" alt="art"></div>
+            <div class="gallery-item" data-category="art"><img src="./assets/art (6).jpg" alt="art"></div>
+            <div class="gallery-item" data-category="art"><img src="./assets/art (7).jpg" alt="art"></div>
+            <div class="gallery-item" data-category="art"><img src="./assets/art (5).jpg" alt="art"></div>
+
+            <!-- food -->
+            <div class="gallery-item" data-category="food"><img src="./assets/food (1).jpg" alt="food"></div>
+            <div class="gallery-item" data-category="food"><img src="./assets/food (2).jpg" alt="food"></div>
+            <div class="gallery-item" data-category="food"><img src="./assets/food (4).jpg" alt="food"></div>
+            <div class="gallery-item" data-category="food"><img src="./assets/food (3).jpg" alt="food"></div>
+
+        </div>
+
+            <!-- lightbox -->
+            <div class="lightbox">
+                <span class="close-btn"><i class="fa-regular fa-circle-xmark"></i></span>
+                <button class="prev-btn"><i class="fa-solid fa-chevron-left"></i></button>
+                <img class="lightbox-img" src="" alt="LightBox Image">
+                <button class="next-btn"><i class="fa-solid fa-chevron-right"></i></button>
+            </div>
+
+
+
+    <!-- custom js -->
+    <script src="./index.js"></script>
+
+</body>
+</html>
